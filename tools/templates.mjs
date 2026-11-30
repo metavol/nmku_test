@@ -13,7 +13,7 @@ const mailto = e => { // メールアドレスを機械的な収集から守る�
   return `<a href="mailto:${enc}">${enc}</a>`;
 };
 
-const MARK = `<svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 31 C14 31 16 9 34 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="26.5" cy="14" r="4.2" class="brand-dot"/></svg>`;
+const MARK = `<svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="2.75" y="2.75" width="34.5" height="34.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 9 C 13 9 15 31 32 31" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="27" cy="13" r="4.2" class="brand-dot"/></svg>`;
 // 減衰曲線（半減期）をモチーフにした飾り線
 const DECAY = `<svg class="decay" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4 C 220 4 300 112 1200 116" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>`;
 
@@ -236,7 +236,6 @@ export function home(ctx) {
     <h1 class="hero-copy">${h.copy.map(l => `<span>${esc(l)}</span>`).join('')}</h1>
     <p class="hero-lead">${esc(h.lead)}</p>
   </div>
-  <a class="hero-scroll" href="#doors" aria-label="下へ"><span>Scroll</span></a>
 </section>
 
 <section class="doors" id="doors" aria-label="目的別のご案内">
