@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kenichi Nakajima, MD, PhD | Curriculum Vitae</title>
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --text:#1f2937;
+      --muted:#5b6472;
+      --line:#d9e1ea;
+      --accent:#0f5c6e;
+      --accent-soft:#e8f3f5;
+      --highlight:#b91c1c;
+      --shadow:0 10px 28px rgba(20,35,60,.08);
+      --maxw:1080px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:"Helvetica Neue", Arial, sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.65;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{width:min(100% - 32px, var(--maxw)); margin:0 auto}
+    .hero{
+      background:linear-gradient(135deg,#0f5c6e 0%,#1f4258 100%);
+      color:#fff;
+      padding:48px 0 36px;
+    }
+    .hero-inner{
+      display:grid;
+      grid-template-columns:170px 1fr;
+      gap:28px;
+      align-items:center;
+    }
+    .portrait{
+      width:160px;
+      height:160px;
+      object-fit:cover;
+      border-radius:18px;
+      border:4px solid rgba(255,255,255,.25);
+      background:rgba(255,255,255,.1);
+    }
+    .hero h1{
+      margin:0 0 8px;
+      font-size:clamp(1.9rem,4vw,2.8rem);
+      line-height:1.2;
+      letter-spacing:.02em;
+    }
+    .subtitle{margin:0; font-size:1.08rem; color:rgba(255,255,255,.92)}
+    .meta{margin-top:14px; font-size:.98rem; color:rgba(255,255,255,.82)}
+    .badge{
+      display:inline-block;
+      background:rgba(255,255,255,.14);
+      color:#fff;
+      padding:4px 11px;
+      border-radius:999px;
+      font-size:.86rem;
+      margin-top:10px;
+      border:1px solid rgba(255,255,255,.18);
+    }
+    .nav{
+      background:#fff;
+      border-bottom:1px solid var(--line);
+      position:sticky;
+      top:0;
+      z-index:10;
+    }
+    .nav .container{
+      display:flex;
+      gap:18px;
+      overflow-x:auto;
+      padding:12px 0;
+      white-space:nowrap;
+    }
+    .nav a{color:var(--muted); font-size:.95rem}
+    .nav a:hover{color:var(--accent); text-decoration:none}
+    main{padding:28px 0 56px}
+    section{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:28px;
+      margin-bottom:24px;
+      box-shadow:var(--shadow);
+    }
+    h2{
+      margin:0 0 18px;
+      font-size:1.45rem;
+      color:var(--accent);
+      border-bottom:2px solid var(--accent-soft);
+      padding-bottom:8px;
+    }
+    h3{
+      margin-top:24px;
+      margin-bottom:10px;
+      font-size:1.08rem;
+      color:#16384a;
+    }
+    .lead{color:var(--muted); margin-top:0}
+    .timeline{
+      list-style:none;
+      padding:0;
+      margin:0;
+      display:grid;
+      gap:12px;
+    }
+    .timeline li{
+      display:grid;
+      grid-template-columns:150px 1fr;
+      gap:16px;
+      padding-bottom:12px;
+      border-bottom:1px solid #edf1f5;
+    }
+    .timeline li:last-child{border-bottom:0; padding-bottom:0}
+    .period{color:var(--muted); font-weight:600}
+    .two-col{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:24px;
+    }
+    .simple-list,.tag-list,.pub-list{margin:0; padding-left:20px}
+    .simple-list li,.tag-list li,.pub-list li{margin-bottom:8px}
+    .pub-note{
+      font-size:.95rem;
+      color:var(--muted);
+      margin-bottom:14px;
+    }
+    .pub-list li{margin-bottom:14px}
+    .topic{color:var(--highlight); font-weight:600}
+    .footer{color:var(--muted); font-size:.95rem; padding:10px 0 40px}
+    .small{font-size:.94rem; color:var(--muted)}
+    .cta{
+      margin-top:18px;
+      padding:14px 16px;
+      border-radius:14px;
+      background:var(--accent-soft);
+      color:#184150;
+    }
+    @media (max-width:760px){
+      .hero-inner,.two-col,.timeline li{grid-template-columns:1fr}
+      .portrait{width:140px; height:140px}
+      section{padding:22px}
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <img src="knPhoto.png" alt="Portrait of Kenichi Nakajima" class="portrait" />
+      <div>
+        <h1>Kenichi Nakajima, MD, PhD</h1>
+        <p class="subtitle">
+          Professor, Department of Functional Imaging and Artificial Intelligence (until 2024), Nuclear Medicine Researcher<br>
+          Kanazawa University
+        </p>
+       <p class="meta"> Nuclear medicine physician specializing in cardiac imaging, with a focus on quantitative imaging, AI-based risk modeling (including sympathetic images), and prognostic stratification in cardiovascular diseases.</p>
+        <p class="meta">Nuclear medicine • Nuclear cardiology • Quantitative imaging • Artificial intelligence</p>
+        <div class="badge">Curriculum Vitae / Research Profile</div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <div class="container">
+      <a href="#career">Career</a>
+      <a href="#societies">Academic Activities</a>
+      <a href="#research">Research Interests</a>
+      <a href="#publications">Selected Publications</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section id="career">
+      <h2>Career Overview</h2>
+      <p class="lead">Academic and clinical career at Kanazawa University, with research training in France and longstanding work in nuclear medicine and nuclear cardiology.</p>
+      <ul class="timeline">
+        <li><span class="period">1973/04–1979/03</span><span>Kanazawa University School of Medicine</span></li>
+        <li><span class="period">1979/04–1983/03</span><span>Postgraduate course, Kanazawa University</span></li>
+        <li><span class="period">1987/09–1988/09</span><span>Research training at Service Hospitalier Frédéric Joliot, Commissariat à l’Énergie Atomique, France</span></li>
+        <li><span class="period">1989/10</span><span>Kanazawa University Hospital, Kanazawa</span></li>
+        <li><span class="period">1994/04</span><span>Assistant Professor, Department of Nuclear Medicine</span></li>
+        <li><span class="period">2007/02</span><span>Associate Professor, Department of Biotracer Medicine, Graduate School of Medical Science, Kanazawa University</span></li>
+        <li><span class="period">2008/04</span><span>Associate Professor, Faculty of Medicine, Institute of Medical, Pharmacological and Health Sciences, Kanazawa University</span></li>
+        <li><span class="period">2010/10</span><span>Clinical Professor, Kanazawa University Hospital</span></li>
+        <li><span class="period">2019/04–2024/03</span><span>Professor, Department of Functional Imaging and Artificial Intelligence, Graduate School of Advanced Preventive Medical Sciences, Kanazawa University</span></li>
+      </ul>
+    </section>
+
+    <section id="societies">
+      <h2>Academic Activities, Editorial Service, and Awards</h2>
+      <div class="two-col">
+        <div>
+          <h3>Academic Society Activities</h3>
+          <ul class="simple-list">
+            <li><strong>Japanese Society of Nuclear Medicine (JSNM)</strong>
+              <ul>
+                <li>Chief, Working Group for Standardization of Myocardial SPECT in the Japanese Population (2005.10–2007.10)</li>
+                <li>Chief, Working Group for Clinical Validation of JSNM 2007 Databases for Myocardial SPECT (2007.10–2009.10)</li>
+                <li>Chief, Working Group for Creation of Common Databases in Nuclear Cardiology and Cross-calibration Among Software Programs (2013.10–2015.10)</li>
+                <li>J-ACCESS investigations since 2001</li>
+                <li>Chief, Committee for Imaging Evaluation, J-ACCESS 3 and 4</li>
+                <li>Committee on Education / Qualification</li>
+                <li>Committee on Communications and Public Relations</li>
+                <li>Committee on Database</li>
+                <li>Editorial Board, Annals of Nuclear Medicine (1998–2001)</li>
+              </ul>
+            </li>
+            <li><strong>American Society of Nuclear Cardiology</strong>
+              <ul><li>Editorial Board, Journal of Nuclear Cardiology (since January 2014)</li></ul>
+            </li>
+            <li><strong>Japanese Circulation Society</strong>
+              <ul>
+                <li>Member, Guidelines for Nuclear Cardiology</li>
+                <li>Member, Guidelines for Chronic Ischemic Heart Disease</li>
+              </ul>
+            </li>
+            <li><strong>Japanese Society of Nuclear Cardiology</strong>
+              <ul>
+                <li>Board of Directors since 2006/11</li>
+                <li>Vice Chairperson since 2014/06</li>
+                <li>Chairperson from 2016/06 to 2018/08</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Memberships</h3>
+          <ul class="simple-list">
+            <li>Society of Nuclear Medicine</li>
+            <li>European Association of Nuclear Medicine</li>
+            <li>American Society of Nuclear Cardiology</li>
+            <li>Japan Radiological Society</li>
+            <li>Japanese Circulation Society</li>
+            <li>Japanese College of Cardiology, FJCC</li>
+            <li>Japanese Society of Cardiovascular Imaging and Dynamics</li>
+            <li>Japan Radioisotope Association</li>
+          </ul>
+
+          <h3>Editorial Boards</h3>
+          <ul class="simple-list">
+            <li>International Journal of Cardiology (Elsevier), since 2016.10</li>
+            <li>Clinical and Translational Imaging (Springer), since 2016.09</li>
+            <li>Journal of Nuclear Cardiology, since 2014.01</li>
+          </ul>
+
+          <h3>Awards</h3>
+          <ul class="simple-list">
+            <li>1985, Award of the Japanese Society of Nuclear Medicine</li>
+            <li>1986, Young Investigator Award, International Symposium on Cardiac Arrhythmia, Kanazawa, Japan</li>
+            <li>May 2009, Best Regional Abstract Award, 9th International Conference of Nuclear Cardiology, Barcelona, Spain</li>
+            <li>2009, Hisada Prize, Annals of Nuclear Medicine</li>
+            <li>May 2013, Best Regional Abstract Award, 11th International Conference of Nuclear Cardiology, Berlin, Germany</li>
+            <li>May 7, 2017, Best Regional Abstract Award, International Conference of Nuclear Cardiology and Cardiac CT, Vienna, Austria</li>
+            <li>Oct. 2019, Hisada Prize, Annals of Nuclear Medicine</li>
+            <li>Sep. 2024, Zaret-Beller Elite Reviewer Award, Journal of Nuclear Cardiology</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2>Research Interests</h2>
+      <ul class="tag-list">
+        <li>Nuclear cardiology</li>
+        <li>Multicenter studies</li>
+        <li>Quantification and computer applications</li>
+        <li>Instrumentation in nuclear medicine</li>
+        <li>Prognosis and risk stratification</li>
+        <li>Development of nuclear medicine software</li>
+        <li>General nuclear medicine, diagnosis, and treatment</li>
+        <li>PET and SPECT</li>
+        <li>Gastroenterology-related nuclear medicine applications</li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Selected Publications</h2>
+      <p class="pub-note">Recent representative publications are listed below. The remaining publications are on <a href="reference.html">reference.html</a>. For PDF or reprint requests, please <a href="mailto:nakajima@med.kanazawa-u.ac.jp">contact by e-mail</a>.</p>
+      <ol class="pub-list">
+        <li><strong>[Dual-energy, WR]</strong> Nakajima K, Makida S, Okamura M, Kawashiri M, Shibutani T. Energy Spectrum-Based Correction of Washout Rates in <span class="topic">Dual-Isotope 123I-BMIPP/201Tl imaging.</span> <strong>Ann Nucl Med 2026</strong>; https://doi.org/10.1007/s12149-026-02235-8</li>
+        <li><strong>[aBSI vs BOENAVI]</strong> Matsumura T, Nakajima K,  Mizokami A, Wakabayashi H, Richter J, Kinuya S. Comparison of automated bone scan indexes in patients with prostate cancer: <span class="topic">aBSI and BONENAVI</span>.</span> <strong>Ann Nucl Med 2026</strong>; https://doi.org/10.1007/s12149-026-02244-7</li>
+         <li><strong>[HF Risk Model]</strong> Nakajima K, Doi T, Nakata T, Nakahashi T, Tada H, Wakabayashi H, Verberne HJ. Stratifying <span class="topic">risk of heart failure death and arrhythmic events</span>: a <sup>123</sup>I-meta-iodobenzylguanidine-based multinomial logistic model. <strong>Eur J Nucl Med Mol Imaging 2026</strong>; 53:3375-3390. https://doi:10.1007/s00259-026-07776-8</li>
+        <li><strong>[SMILe multicenter]</strong> Nakajima K, Komatsu J, Matsumura T, Orimo S, Yoshita M, Frantellizzi V, De Feo MS, Greenfinch G, Thomas A, Assante R, Acampa W, Shirasaki N, Yokoyama K, Wakabayashi H, Noguchi-Shinohara M, Ono K, Kinuya S. Multicenter development and validation of a probability-based model to diagnose <span class="topic">Lewy body disease using <sup>123</sup>I-meta-iodobenzylguanidine</span>. <strong>Eur J Nucl Med Mol Imaging 2026</strong>; 53:3481-3494. https://doi:10.1007/s00259-025-07706-0</li>
+        <li><strong>[Cardiac amyloidosis, M/C ratio]</strong> Yamashita S, Nakajima K, Kitano T, Kato H, Yoneyama T, Yamamoto H, Yokoyama K. Myocardium-to-cavity ratio derived from simultaneous 99mTc-PYP/<sup>201</sup>Tl dual-isotope SPECT imaging to differentially diagnose <span class="topic">transthyretin cardiac amyloidosis</span>. <strong>EJNMMI Reports 2025</strong>; 9:22. https://doi:10.1186/s41824-025-00255-7</li>
+        <li><strong>[Dual-isotope]</strong> Shibutani T, Onoguchi M, Yoneyama H, Konishi T, Nakajima K.Simultaneous <span class="topic">dual-isotope SPECT</span> imaging using a cardiac cadmium-zinc-telluride camera with various Technetium-99m to Iodine-123 ratios. <strong>EJNMMI Reports 2025</strong>; 9, 36. https://doi.org/10.1186/s41824-025-00272-6 </li>
+        <li><strong>[MIBG NDB]</strong> Zhang X, Nakajima K, Acampa W, Assante R, D’Antonio A, Okuda K, Yokoyama K, Kinuya S. Establishment of a <span class="topic"><sup>123</sup>I-meta-iodobenzylguanidine normal database for D-SPECT</span> using Japanese and Italian data. <strong>Ann Nucl Med 2025</strong>; 39(9):952-965. https://doi:10.1007/s12149-025-02061-4</li>
+        <li><strong>[TGCV]</strong> Hirano K, Okamura S, Sugimura K, Miyauchi H, Nakano Y, Nochioka K, Hashimoto C, Iwanaga Y, Nakajima K, Yamaguchi S, Yasui Y, Shimamoto S, Hirano M, Okune M, Nishimura Y, Shimoyama H, Nagasawa Y, Amano T, Kuniyoshi S, Hui S, Zaima N, Ikeda Y, Yamada T, Fujimoto S, Sakata Y, Kobayashi K. Long-term survival and durable recovery of heart failure in patients with <span class="topic">triglyceride deposit cardiomyovasculopathy</span> treated with tricaprin. <strong>Nature Cardiovascular Research 2025</strong>; 4:266–274. <a href="https://doi.org/10.1038/s44161-025-00611-7">DOI</a></li>
+        <li><strong>[MIBG CHF]</strong> Nakajima K, Nakata T, Doi T, Verschure DO, Frantellizzi V, DeFeo MS, Tada H, Verberne HJ. Cardiac sympathetic activity and lethal arrhythmic events: insight into the <span class="topic">bell-shaped relationship</span> between <sup>123</sup>I-meta-iodobenzylguanidine activity and event rates. <strong>EJNMMI Research 2024</strong>; 14:67. <a href="https://doi.org/10.1186/s13550-024-01131-4">DOI</a></li>
+        <li>De Raedt S, Peeters I, Vanderschueren G, Nous A, Bourgeois S, Vandervorst F, De Keyser J, Nakajima K, Verberne HJ. Washout rate of cardiac <sup>123</sup>I-meta-iodobenzylguanidine and ischemic <span class="topic">stroke outcome</span>. <strong>J Nucl Cardiol 2024</strong>:102105.</li>
+        <li><strong>[MIBG Lewy]</strong> Saito S, Nakajima K, Komatsu J, Shibutani T, Wakabayashi H, Mori H, Takata A, Ono K, Kinuya S. Absolute quantitation of sympathetic nerve activity using [<sup>123</sup>I] metaiodobenzylguanidine SPECT-CT in neurology. <strong>EJNMMI Reports 2024</strong>; 8(1):15.</li>
+        <li><strong>[J-ACCESS]</strong> Kiso K, Nakajima K, Nimura Y, Nishimura T. A novel algorithm developed using machine learning and a J-ACCESS database can estimate defect scores from myocardial perfusion single-photon emission tomography images. <strong>Ann Nucl Med 2024</strong>; 38(12):980-988.</li>
+        <li><strong>[SMILe index]</strong> Nakajima K, Matsumura T, Komatsu J, Wakabayashi H, Ono K, Kinuya S. Sympathetic <sup>123</sup>I-metaiodobenzylguanidine index for <span class="topic">Lewy body disease</span>: probability-based diagnosis and identifying patients exempt from late imaging. <strong>Ann Nucl Med 2024</strong>; 38:814-824. <a href="https://link.springer.com/article/10.1007/s12149-024-01950-4">Springer</a></li>
+        <li><strong>[Heterogeneity index]</strong> Chimura M, Ohtani T, Sera F, Higuchi R, Kajitani K, Nakajima K, Sakata Y. Novel indices representing <span class="topic">heterogeneous distributions of myocardial perfusion imaging</span>. <strong>Ann Nucl Med 2024</strong>; 38:468-474.</li>
+        <li><strong>[PROSTAT-BSI]</strong> Zhang X, Nakajima K, Mizokami A, Horikoshi H, Nishimoto K, Hashine K, Matsuyama H, Takahashi S, Wakabayashi H, Kinuya S. <span class="topic">Flare phenomenon</span> visualized by 99mTc-bone scintigraphy has prognostic value for patients with metastatic castration-resistant prostate cancer. <strong>Ann Nucl Med 2024</strong>; 38:428-440.</li>
+        <li><strong>[High-performance cardiac SPECT]</strong> Nakajima K, Shibutani T, Massanes F, Shimizu T, Yoshida S, Onoguchi M, Kinuya S, Vija H. Myocardial perfusion imaging with retrospective gating and <span class="topic">integrated correction of attenuation, scatter, respiration, motion, and arrhythmia</span>. <strong>J Nucl Cardiol 2023</strong>; 30:2773-2789.</li>
+        <li><strong>[BMIPP WR]</strong> Nakajima K, Miyauchi H, Hirano K, Fujimoto S, Kawahito M, Iimori T, Kudo T. Practice recommendation for measuring <span class="topic">washout rates in <sup>123</sup>I-BMIPP</span> fatty acid images. <strong>Ann Nucl Cardiol 2023</strong>; 9:3-10; <strong>Ann Nucl Med 2023</strong>; 38:1-8 (copublication).</li>
+        <li><strong>[Virtual planar image]</strong> Nakajima K, Shibutani T. Are nuclear medicine images quantified in <span class="topic">2D and 3D</span> equally functional? <strong>J Nucl Cardiol 2023</strong>; 30:1968-1972.</li>
+        <li><strong>[J-ACCESS]</strong> Nakajima K, Nishimura T. <span class="topic">J-ACCESS</span> investigation and nuclear cardiology in Japan: implications for heart failure. <strong>Ann Nucl Med 2023</strong>; 37:317-327.</li>
+        <li><strong>[Cardiac Sarcoidosis]</strong> Yoshida S, Nakata T, Naya M, Momose M, Taniguchi Y, Fukushima Y, Moroi M, Okizaki A, Hashimoto A, Kiko KT, Hida S, Takehana K, Nakajima K. Prognostic implications of <span class="topic">sarcoidosis granulomas</span>: insights from the multicenter registry, the Japanese Cardiac Sarcoidosis Prognostic Study. <strong>Circulation Reports 2023</strong>; 5:252-259.</li>
+        <li><strong>[TGCV]</strong> Hirano K, Higashi M, Nakajima K. Remarkable regression of diffuse coronary atherosclerosis in patients with <span class="topic">triglyceride deposit cardiomyovasculopathy</span>. <strong>Eur Heart J 2023</strong>; 44(13):1191.</li>
+        <li><strong>[Risk model]</strong> Nakajima K, Tada H. Seeing is believing: visualization of <span class="topic">multivariable risk models</span>. <strong>J Nucl Cardiol 2023</strong>; 30:764-768.</li>
+        <li><strong>[MIBG]</strong> Okuda K, Nakajima K, Kitamura C, Ljungberg M, Hosoya T, Kirihara Y, Hashimoto M. <span class="topic">Machine learning-based prediction of conversion coefficients</span> for I-123 metaiodobenzylguanidine heart-to-mediastinum ratio. <strong>J Nucl Cardiol 2023</strong>;30:1630-1641. doi:10.1007/s12350-023-03198-3</li>
+      </ol>
+      <div class="cta">A more publication list is available here: <a href="reference.html"><strong>reference (continued)</strong></a></div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>For reprint requests or inquiries, please send an e-mail to <a href="mailto:nakajima@med.kanazawa-u.ac.jp">nakajima@med.kanazawa-u.ac.jp</a>.</p>
+      <p class="small">Related site: <a href="http://nucmed.w3.kanazawa-u.ac.jp">Nuclear Medicine Home (Japanese)</a></p>
+    </section>
+
+    <div class="footer">Updated: April 2, 2026</div>
+  </main>
+</body>
+</html>

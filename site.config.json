@@ -1,0 +1,97 @@
+{
+  "url": "https://nucmed.w3.kanazawa-u.ac.jp",
+  "name": "金沢大学 核医学",
+  "nameFull": "金沢大学医薬保健研究域医学系 核医学 ／ 金沢大学附属病院 核医学診療科",
+  "nameEn": "Department of Nuclear Medicine, Kanazawa University",
+  "description": "金沢大学医薬保健研究域医学系 核医学・金沢大学附属病院 核医学診療科の公式サイトです。1973年に日本で初めて開講した核医学講座として、核医学診断・核医学治療・研究・教育に取り組んでいます。",
+
+  "contact": {
+    "postcode": "〒920-8641",
+    "address": "石川県金沢市宝町13-1",
+    "place": "金沢大学附属病院 核医学診療科",
+    "tel": "076-265-2333",
+    "fax": "076-234-4257",
+    "email": "nuclmed@med.kanazawa-u.ac.jp",
+    "map": "https://www.google.com/maps/search/?api=1&query=金沢大学附属病院"
+  },
+
+  "sns": [
+    { "label": "Instagram", "url": "https://www.instagram.com/kanazawa.nucmed/" },
+    { "label": "Facebook", "url": "https://www.facebook.com/nm.kanazawa/" }
+  ],
+
+  "hero": {
+    "copy": ["診て、治す。", "核医学。"],
+    "lead": "1973年、日本で最初に開講した核医学講座。",
+    "en": "Theranostics since 1973",
+    "seconds": 7,
+    "slides": [
+      { "image": "/assets/img/hero/hero-01.jpg", "position": "50% 62%", "alt": "金沢大学附属病院" }
+    ]
+  },
+
+  "homeNewsCount": 7,
+
+  "doors": [
+    { "title": "患者さんへ", "en": "For Patients", "text": "外来のご案内、甲状腺の核医学治療、ヨウ素制限の食事療法など。", "url": "/gairai/" },
+    { "title": "医療関係者の方へ", "en": "For Physicians", "text": "PET/CT検査の書類、核医学治療のご紹介、カンファレンス・研究会。", "url": "/petct/" },
+    { "title": "学生・研修医の方へ", "en": "For Students & Residents", "text": "実習・研修・大学院・入局のご案内。見学はいつでも歓迎します。", "url": "/lectures/" }
+  ],
+
+  "nav": [
+    { "title": "教室紹介", "url": "/about/", "children": [
+      { "title": "教室について・核医学とは", "url": "/about/" },
+      { "title": "スタッフ紹介", "url": "/staff/" },
+      { "title": "専門分野（心臓・腫瘍・脳・内分泌）", "url": "/works/#専門分野" },
+      { "title": "リンク", "url": "/link/" }
+    ]},
+    { "title": "患者さんへ", "url": "/gairai/", "children": [
+      { "title": "外来診療のご案内", "url": "/gairai/" },
+      { "title": "バセドウ病の治療", "url": "/works/basedow/" },
+      { "title": "バセドウ病の核医学治療", "url": "/works/basedow-radioiodine/" },
+      { "title": "甲状腺以外の核医学治療", "url": "/works/radionuclide-therapy/" },
+      { "title": "ヨウ素制限の食事療法", "url": "/diet/" },
+      { "title": "妊娠と核医学検査", "url": "/works/pregnancy/" }
+    ]},
+    { "title": "医療関係者の方へ", "url": "/petct/", "children": [
+      { "title": "PET/CT検査の書類", "url": "/petct/" },
+      { "title": "診療・検査に関する情報", "url": "/works/" },
+      { "title": "核医学カンファレンス", "url": "/conference/" },
+      { "title": "北陸循環器核医学研究会", "url": "/kenkyukai/" }
+    ]},
+    { "title": "研究・業績", "url": "/papers/", "children": [
+      { "title": "論文・発表・研究費・受賞", "url": "/papers/" },
+      { "title": "進行中の研究に関する公示", "url": "/kouji/" }
+    ]},
+    { "title": "教育・研修", "url": "/lectures/", "children": [
+      { "title": "研修医の皆さんへ", "url": "/lectures/residents/" },
+      { "title": "実習・研修・大学院", "url": "/lectures/" },
+      { "title": "核医学に関する情報", "url": "/lectures/#核医学に関する情報" }
+    ]},
+    { "title": "新着情報", "url": "/news/" }
+  ],
+
+  "sections": {
+    "news":       { "title": "新着情報", "en": "News", "nuclide": ["18", "F"] },
+    "about":      { "title": "教室紹介", "en": "About Us", "nuclide": ["99m", "Tc"] },
+    "staff":      { "title": "スタッフ紹介", "en": "Staff", "nuclide": ["68", "Ga"] },
+    "gairai":     { "title": "外来診療のご案内", "en": "Outpatient", "nuclide": ["123", "I"] },
+    "works":      { "title": "診療・専門分野", "en": "Clinical Practice", "nuclide": ["131", "I"], "groups": ["診療", "専門分野"] },
+    "diet":       { "title": "ヨウ素制限の食事療法", "en": "Low-iodine Diet", "nuclide": ["131", "I"] },
+    "petct":      { "title": "PET/CT検査の書類", "en": "PET/CT Forms", "nuclide": ["18", "F"] },
+    "papers":     { "title": "論文・発表・研究費・受賞", "en": "Publications", "nuclide": ["177", "Lu"], "groups": ["年別", "研究費・受賞", "記録・書籍"], "order": "slug-desc" },
+    "kouji":      { "title": "進行中の研究に関する公示", "en": "Research Disclosure", "nuclide": ["211", "At"], "groups": ["進行中の研究", "終了した研究"] },
+    "lectures":   { "title": "教育・研修", "en": "Education", "nuclide": ["11", "C"], "groups": ["実習・研修・大学院", "核医学に関する情報"] },
+    "conference": { "title": "核医学カンファレンス", "en": "Conference", "nuclide": ["201", "Tl"] },
+    "kenkyukai":  { "title": "北陸循環器核医学研究会", "en": "Study Group", "nuclide": ["123", "I"] },
+    "link":       { "title": "リンク", "en": "Links", "nuclide": ["67", "Ga"] },
+    "ets":        { "title": "食道通過検査ソフトウェア", "en": "Software", "nuclide": ["99m", "Tc"] }
+  },
+
+  "footerLinks": [
+    { "title": "金沢大学", "url": "https://www.kanazawa-u.ac.jp/" },
+    { "title": "金沢大学附属病院", "url": "https://web.hosp.kanazawa-u.ac.jp/" },
+    { "title": "金沢大学医薬保健学域医学類", "url": "https://www.med.kanazawa-u.ac.jp/" },
+    { "title": "日本核医学会", "url": "https://jsnm.org/" }
+  ]
+}

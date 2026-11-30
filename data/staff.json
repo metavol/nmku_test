@@ -1,0 +1,279 @@
+[
+  {
+    "title": "スタッフ",
+    "members": [
+      {
+        "photo": "/uploads/images/staff/staff_profile10.jpg",
+        "name": "平田 健司",
+        "name_en": "Hirata Kenji",
+        "url": "https://researchmap.jp/khirata",
+        "role": "第四代教授、診療科長",
+        "specialty": "核医学診断、核医学治療、人工知能（AI）",
+        "links": [
+          {
+            "label": "研究者情報",
+            "url": "https://ridb.kanazawa-u.ac.jp/public/detail.php?id=11803&page=1&search=1&keyword=%E5%B9%B3%E7%94%B0&andor=AND&tgt1=1&tgt2=&tgt3=&tgt4="
+          }
+        ]
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile11.jpg",
+        "name": "絹谷 清剛",
+        "name_en": "Kinuya Seigo",
+        "url": "https://researchmap.jp/kinuya",
+        "role": "副学長、理事、第三代教授",
+        "specialty": "腫瘍、免疫核医学、核医学治療",
+        "links": [
+          {
+            "label": "研究者情報",
+            "url": "http://ridb.kanazawa-u.ac.jp/public/detail.php?id=2858&page=1&search=1&keyword=%E7%B5%B9%E8%B0%B7&andor=AND&tgt1=1&tgt2=&tgt3=&tgt4="
+          }
+        ]
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile15.jpg",
+        "name": "萱野 大樹",
+        "name_en": "Kayano Daiki",
+        "url": "http://researchmap.jp/read0149462",
+        "role": "准教授",
+        "specialty": "腫瘍、核医学治療、甲状腺",
+        "links": [
+          {
+            "label": "研究者情報",
+            "url": "http://ridb.kanazawa-u.ac.jp/public/detail.php?id=3528&page=1&search=1&keyword=%E8%90%B1%E9%87%8E%20%E5%A4%A7%E6%A8%B9&andor=AND&tgt1=1&tgt2=&tgt3=&tgt4="
+          }
+        ]
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile07.jpg",
+        "name": "稲木 杏吏",
+        "name_en": "Inaki Anri",
+        "url": "http://researchmap.jp/henri3111980",
+        "role": "特任准教授（<a href=\"https://www.ncc.go.jp/jp/epoc/division/functional_imaging/kashiwa/members/index.html\">国立がん研究センター 分野長 併任</a>）",
+        "specialty": "甲状腺、核医学治療",
+        "links": [
+          {
+            "label": "研究者情報",
+            "url": "https://ridb.kanazawa-u.ac.jp/public/detail.php?id=4282&page=1&search=1&keyword=%E7%A8%B2%E6%9C%A8&andor=AND&tgt1=1&tgt2=&tgt3=&tgt4="
+          }
+        ]
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile16.jpg",
+        "name": "若林 大志",
+        "name_en": "Wakabayashi Hiroshi",
+        "url": "https://researchmap.jp/waka_hiroshi_0318",
+        "role": "講師、医局長",
+        "specialty": "腫瘍、心臓、核医学治療",
+        "links": [
+          {
+            "label": "研究者情報",
+            "url": "http://ridb.kanazawa-u.ac.jp/public/detail.php?id=4233&page=1&search=1&keyword=%E8%8B%A5%E6%9E%97&andor=AND&tgt1=1&tgt2=&tgt3=&tgt4="
+          }
+        ]
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile08.jpg",
+        "name": "渡辺 悟",
+        "name_en": "Watanabe Satoru",
+        "url": "https://researchmap.jp/90859703",
+        "role": "講師、教育医長",
+        "specialty": "腫瘍、心臓、核医学治療",
+        "links": [
+          {
+            "label": "研究者情報",
+            "url": "https://ridb.kanazawa-u.ac.jp/public/detail.php?id=4781&page=1&search=1&keyword=%E6%B8%A1%E8%BE%BA&andor=AND&tgt1=1&tgt2=&tgt3=&tgt4="
+          }
+        ]
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile09.jpeg",
+        "name": "廣正 智",
+        "name_en": "Hiromasa Tomo",
+        "url": "https://researchmap.jp/aabbccdd",
+        "role": "助教、病棟医長",
+        "specialty": "核医学治療、腫瘍",
+        "links": [
+          {
+            "label": "研究者情報",
+            "url": "https://ridb.kanazawa-u.ac.jp/public/detail.php?id=11415&page=1&search=1&keyword=%E5%BB%A3%E6%AD%A3&andor=AND&tgt1=1&tgt2=&tgt3=&tgt4="
+          }
+        ]
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile17.jpg",
+        "name": "森 博史",
+        "name_en": "Mori Hiroshi",
+        "url": "https://researchmap.jp/hirmri",
+        "role": "助教、外来医長",
+        "specialty": "核医学治療、画像診断",
+        "links": [
+          {
+            "label": "研究者情報",
+            "url": "https://ridb.kanazawa-u.ac.jp/public/detail.php?id=8432&page=1&search=1&keyword=%E6%A3%AE&andor=AND&tgt1=1&tgt2=&tgt3=&tgt4="
+          }
+        ]
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile18.jpg",
+        "name": "赤谷 憲一",
+        "name_en": "Akatani Norihito",
+        "url": "https://researchmap.jp/nori_Akatani",
+        "role": "助教、研究医長",
+        "specialty": "腫瘍、核医学治療",
+        "links": [
+          {
+            "label": "研究者情報",
+            "url": "https://ridb.kanazawa-u.ac.jp/public/detail.php?id=8314&page=1&search=1&keyword=%E8%B5%A4%E8%B0%B7&andor=AND&tgt1=1&tgt2=&tgt3=&tgt4="
+          }
+        ]
+      },
+      {
+        "name": "國田 優志",
+        "name_en": "Kunita Yuji",
+        "role": "医員"
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile19.jpg",
+        "name": "高田 亜希",
+        "name_en": "Takata Aki",
+        "role": "医員"
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile20.jpg",
+        "name": "松村 武史",
+        "name_en": "Matsumura Takeshi",
+        "url": "/lectures/greetings/",
+        "role": "医員、大学院生"
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile35.jpg",
+        "name": "吉田 智貴",
+        "name_en": "Yoshida Tomoki",
+        "url": "/lectures/greetings/",
+        "role": "医員"
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile33.jpg",
+        "name": "Vu Hoang Minh Chau",
+        "name_en": "",
+        "url": "/lectures/greetings/",
+        "role": "大学院生"
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile34.jpg",
+        "name": "楊 新竹",
+        "name_en": "Yang Xinzhu",
+        "url": "/lectures/greetings/",
+        "role": "大学院生"
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile31.jpg",
+        "name": "嶋崎 幹大",
+        "name_en": "Shimazaki Mikihiro",
+        "url": "/lectures/greetings/",
+        "role": "医員、大学院生"
+      },
+      {
+        "photo": "/uploads/images/staff/staff_profile32.jpg",
+        "name": "姚 建偉",
+        "name_en": "Yao Jianwei",
+        "url": "/lectures/greetings/",
+        "role": "大学院生"
+      },
+      {
+        "name": "中嶋 憲一",
+        "name_en": "Nakajima Kenichi",
+        "url": "https://researchmap.jp/read0009714",
+        "role": "協力研究員（前特任教授）",
+        "specialty": "心臓、機器(SPECT、PET)、データ解析、ソフト開発、人工知能",
+        "links": [
+          {
+            "label": "詳細情報",
+            "url": "/ps/nakajima.html"
+          }
+        ]
+      },
+      {
+        "name": "齊藤 晋太郎",
+        "name_en": "Saito Shintaro",
+        "url": "https://researchmap.jp/hehechon2929",
+        "role": "協力研究員（留学中）"
+      }
+    ]
+  },
+  {
+    "title": "歴代教授",
+    "members": [
+      {
+        "name": "久田 欣一",
+        "name_en": "Hisada Kinichi",
+        "role": "初代教授"
+      },
+      {
+        "name": "利波 紀久",
+        "name_en": "Tonami Norihisa",
+        "role": "第二代教授"
+      }
+    ]
+  },
+  {
+    "title": "当科出身の先生（2010年以降）",
+    "members": [
+      {
+        "name": "陳 卓勍",
+        "name_en": "Chen Zhuoqing",
+        "url": "/lectures/phd/"
+      },
+      {
+        "name": "虎谷 文音",
+        "name_en": "Toratani Ayane"
+      },
+      {
+        "name": "張 雪",
+        "name_en": "Zhang Xue",
+        "url": "/lectures/phd/"
+      },
+      {
+        "name": "山瀬 喬史",
+        "name_en": "Yamase Takafumi",
+        "url": "https://researchmap.jp/tkfmyms",
+        "role": "2024年より公立松任石川中央病院"
+      },
+      {
+        "name": "瀧 淳一",
+        "name_en": "Taki Junichi",
+        "url": "https://researchmap.jp/read0180817",
+        "role": "2022年4月より金沢先進医学センター PETセンター長"
+      },
+      {
+        "name": "望月 孝史",
+        "name_en": "Mochizuki Takafumi",
+        "role": "2010年6月より金沢先進医学センター PETセンター長<br/> 2022年4月より金沢医科大学病院 特任教授"
+      },
+      {
+        "name": "松尾 信郎",
+        "name_en": "Matsuo Shinro",
+        "url": "https://researchmap.jp/read0211830",
+        "role": "<span style=\"color: rgb(53, 162, 175)\">2019年4月より医療法人清和会松尾医院 院長</span>"
+      },
+      {
+        "name": "松成 一朗",
+        "name_en": "Matsunari Ichiro",
+        "url": "https://researchmap.jp/7000013717",
+        "role": "<span style=\"color: rgb(53, 162, 175)\">2015年4月より埼玉医科大学病院 核医学診療科 教授</span>"
+      },
+      {
+        "name": "福岡 誠",
+        "name_en": "Fukuoka Makoto",
+        "role": "2014年4月より石川県立中央病院"
+      },
+      {
+        "name": "奥田 光一",
+        "name_en": "Okuda Koichi",
+        "url": "https://researchmap.jp/koichiokuda",
+        "role": "2013年より金沢医科大学 物理学<br/> 2022年より弘前大学 保健学研究科 保健学専攻 放射線技術科学領域 准教授<br/> 2026年より金沢大学 医薬保健研究域 保健学系 教授"
+      }
+    ]
+  }
+]

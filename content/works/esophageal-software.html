@@ -1,0 +1,73 @@
+---
+title: 食道シンチグラフィ（食道通過検査）の解析ソフトウェアの提供
+group: 診療
+order: 7
+old_id: 7
+---
+<div>
+<h4>New Software Algorithm for Esophageal Transit Study</h4>
+<p>Dynamic esophageal transit scintigraphy is a diagnostic procedure to evaluate esophageal functional abnormalities of motility or peristalsis.The analysis of condensed images has been used. Each frame was compressed to a single column, and the columns were assembled into a condensed image, whose horizontal and vertical directions included temporal and spatial dimensions.</p>
+<p>In this study we proposed simple algorithm of "sliding sum image" for comparable but simpler and rapid algorithm.</p>
+<h4>Sliding sum image of the espophageal transit</h4>
+<p>In the sliding sum image presented in this study, serial dynamic images are horizontally shifted rightwards by n pixels (n=1 to the last image number), and they are added in the final image. Because of the processing of simple image shifting and summation, the processing time for creating summed image is &lt;1 sec and completely operator independent.</p>
+<h4>Method of esophageal transit study</h4>
+<p>The esophageal transit study is performed under fasting condition for at least 6 h. Tc-99m DTPA is mixed with a semi-liquid enteral feeding formula Racol* is used in our hospital.</p>
+<p>Patients are instructed to retain 7-10 mL in their mouth, in which 10 MBq of Tc-99m is mixed, and to swallow it in one gulp. After 30 seconds, the patients repeate dry swallows during each 15-second interval. Serial anterior images were acquired in 64 x 64 matrices for 96 s at 0.5 seconds per frame.</p>
+<p>*Otsuka Pharmaceutical Company, Ltd, Japan (200 kcal with 8.76 g of protein, 4.46 g of lipids, and 31.24 g of carbohydrates)</p>
+<h4>Typical transit patterns</h4>
+<p>Four patterns of normal, transient retention, slight retention and severe retention patterns are observed, depending on the severity of esophageal transit.</p>
+<p>A time activity curve (TAC) is gernerated using a region of interest over the whole esophagus. Retention fraction at 90 seconds (R90) is calculated by the TAC.</p>
+<p>Applicatio to patients with systemic sclerosis is shown in the references.</p>
+<div><img alt="" src="/uploads/images/works/slidingSumVsCondensed.png"/></div>
+<table>
+<tbody>
+<tr>
+<th>pattern</th>
+<th>Condensed and sliding image patterns, TAC</th>
+</tr>
+<tr>
+<td>normal transit pattern</td>
+<td>
+<ul>
+<li>The ingested food passes rapidly into the stomach.</li>
+<li>R90 is usually &lt;20%.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>transient retention pattern</td>
+<td>
+<ul>
+<li>Esophageal retention is transient and emptied from the esophagus after repeated dry swallows.</li>
+<li>R90 is within normal range at 90 second timepoint.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>slight retention pattern</td>
+<td>
+<ul>
+<li>Esophageal retention is slight (moderate in this case). After repeated dry swallows, some portions of foods enter into the stomach, but still remain in the esophagus.</li>
+<li>R90 is &lt;50%</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>severe retention pattern</td>
+<td>
+<ul>
+<li>Esophageal retention is severe. Even after repeated dry swallows, severe retention is continuously observed in the esophagus.</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<div><img alt="" src="/uploads/images/works/esophagealTransitPatterns.png"/></div>
+<h4>References</h4>
+<p>To take contact and reprint request, mail to <a href="mailto:nakajima@med.kanazawa-u.ac.jp">nakajima@med.kanazawa-u.ac.jp</a> . The software "ESOP" is available for PC version (Windows). The esophageal dynamic study of DICOM format will be easily transferred and processed by this software. For software information, send e mail to the address above.</p>
+<ol>
+<li>Nakajima K, Hasegawa M, Inaki A, Wakabayashi H, Hosoya T, Takehara K, Kinuya S. Esophageal transit study using a <span class="font_green">sliding sum image</span>: application to patients with probable and definite systemic sclerosis Ann Nucl Med (2011) 25:325-331[<a href="http://www.ncbi.nlm.nih.gov/pubmed/21243540" rel="noopener" target="_blank">pubmed</a>]</li>
+<li>Nakajima K, Inaki A, Hiramatsu T, Hasegawa M, Fujimoto M, Takehara K, et al. Esophageal transit scintigraphy and structured questionnaire in patients with systemic sclerosis with endoscopically proven reflux esophagitis. Ann Nucl Med. 2009;23:771-6. [<a href="http://www.springerlink.com/content/eh7358g6558031t8/" rel="noopener" target="_blank">Springer</a>][<a href="http://www.ncbi.nlm.nih.gov/pubmed/19851822" rel="noopener" target="_blank">pubmed</a>]</li>
+<li>Nakajima K, Kawano M, Kinuya K, Sato S, Takehara K, Tonami N. The diagnostic value of oesophageal transit scintigraphy for evaluating the severity of oesophageal complications in systemic sclerosis. Nucl Med Commun. 2004; 25:375-81[<a href="http://www.ncbi.nlm.nih.gov/pubmed/15097812" rel="noopener" target="_blank">pubmed</a>]</li>
+</ol>
+</div>

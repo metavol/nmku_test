@@ -1,0 +1,10 @@
+{
+  "name": "kanazawa-nucmed-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node tools/serve.mjs",
+    "news": "node tools/new-news.mjs"
+  }
+}

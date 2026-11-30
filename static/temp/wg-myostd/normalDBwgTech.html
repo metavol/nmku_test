@@ -1,0 +1,159 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html lang="ja">
+
+	<head>
+		<meta http-equiv="content-type" content="text/html;charset=shift_jis">
+		<meta name="generator" content="Adobe GoLive">
+		<title>WG for JSNM Myocardial Standard</title>
+	</head>
+
+	<body bgcolor="#ffffff">
+		<p><font size="+4">心筋標準データベース作成WG</font></p>
+		<div align="right">
+			<p>update: 2005/11/2</p>
+		</div>
+		<p><font size="+2" color="red">正常データの収集: 心筋血流</font></p>
+		<ul>
+			<li><font color="#006600">技術的な観点から
+				
+				</font>
+				<ul>
+					<li>核種の条件
+						<ul>
+							<li>Tc-99m, Tl-201は別に必要<li><font color="blue">MIBIとtetrofosminは区別しない
+							
+							
+							</font>
+							<li>投与量の条件：収集条件によるので最終的に画質が良ければ良い
+						</ul>
+					<li>投影データの条件
+						<ul>
+							<li>64x64, 128x128いずれも可
+							
+							
+							
+							<li>6度/step以下
+							
+							
+							
+							<li><font color="#0000ee">180度と360度収集
+								</font>
+								<ul>
+									<li>360度から180度の切り出しが可能か--&gt;180度切り出したデータを作成してみて（<font color="#0000ee">ソフト上対応しているかどうか</font>），180度収集と差がなければ加算</ul>
+							<li><font color="#0000ee">少なくとも安静はゲート収集</font>を行っていること（心機能と容積の確認のため。8-16分割可）
+							<li><font color="#0000ee">collimator: LEHR, LEGPいずれも可
+							
+							
+							</font>
+							<li>体動がないこと，胆嚢の高集積がないなど，SPECTの適切な条件</ul>
+					<li>集める情報
+						<ul>
+							<li><font color="#0000ee">投影像で集めるか短軸断層像で集めるか，あるいは両者
+								</font>
+								<ul>
+									<li>投影像
+									
+									
+									
+									<li>再構成のfilter条件をできる限り統一 (BW-rampなどcutoffの許容範囲設定)
+								
+								
+								
+								</ul>
+							<li>ゲートデータと加算データ
+							
+							
+							
+							<li>QGS処理の最終結果のページのハードコピーまたは画面キャプチャー（容積，駆出分画，容積曲線の見えるもので，いずれも画像ファイルでもコピーでも良い）</ul>
+					<li>DICOMデータへの変換
+				
+					
+					
+					<li>患者情報のマスキング（適当なIDをつける。各施設を出る時点で匿名化）<li><font color="#0000ee">データを一旦１施設に集め適否を確認</font>
+						<ul>
+							<li>DICOMに変換したデータに適当なdummy患者情報つけた後
+						</ul>
+					
+					<li>Cedars Sinai - QPSでの処理
+					<li>原データより標準ファイルの作成
+					<li>標準ファイルの各メーカーのワークステーションへの移行
+						<ul>
+							<li>短軸像からの各WSで処理のし直しが必要か，それとも最終の標準ファイルだけの移行で可能か
+						</ul>
+					
+				</ul>
+			
+		</ul>
+		<p><font size="+2" color="red">正常データの収集: <sup>123</sup>I-BMIPP, MIBG</font></p>
+		<ul>
+			<li><font color="#006600">技術的な観点から
+				</font>
+				<ul>
+					<li>核種の条件
+						<ul>
+							<li>I-123 BMIPP
+							
+							
+							<li>I-123 MIBG
+						
+						
+						</ul>
+					<li>投影データの条件
+						<ul>
+							<li>64x64, 128x128いずれも可
+							
+							
+							<li>6度/step以下
+							
+							
+							<li>180度と360度収集
+								<ul>
+									<li><font color="#0000ee">360度から180度の切り出しが可能か-</font>-&gt;180度切り出したデータを作成してみて，180度収集と差がなければ加算
+								</ul>
+							<li>collimator: ME, LEGP, LEHR
+								<ul>
+									<li><font color="#0000ee">ヨードのエネルギーに対応しているコリメータ（あるいはI-123非対応のLEHRも入れるか）</font>
+									<li><font color="#0000ee">MEとLEは別に集めるかどうか --&gt; 個別に作成してみて有意差がなければ加算</font>
+								</ul>
+							<li>体動がないこと
+						
+						
+						</ul>
+					<li>集める情報
+						<ul>
+							<li><font color="#0000ee">投影像で集めるか短軸断層像で集めるか，あるいは両者
+								</font>
+								<ul>
+									<li>投影像
+									
+									
+									<li>再構成のfilter条件をできる限り統一 (BW-rampなどcutoffの許容範囲設定)
+								
+								
+								</ul>
+							<li><font color="#0000ee">I-123 MIBGは前面像のデータ（マトリクスは64～256）</font>
+						</ul>
+					<li>DICOMデータへの変換
+				
+					
+					<li>
+						<ul>
+							<li>
+						</ul>
+					<li>Cedars Sinai - QPSでの処理
+					
+					<li>原データより標準ファイルの作成
+					
+					<li>標準ファイルの各メーカーのワークステーションへの移行
+						<ul>
+							<li>短軸像からの各WSで処理のし直しが必要か，それとも最終の標準ファイルだけの移行で可能か
+						
+						</ul>
+					
+				</ul>
+			
+		</ul>
+	</body>
+
+</html>

@@ -1,0 +1,131 @@
+---
+title: SPECTによる定量評価の方法
+group: 核医学に関する情報
+order: 18
+old_id: 45
+---
+<div>
+<p>従来よりPETと比較してSPECTの欠点としてあげられた定量性に関する限界も，最近のコンピュータ技術の進歩により，真の定量化にむけ実現の可能性が見えてきました。また，この定量化に相応しい，血流，代謝，神経機能などの新しい放射性医薬品の開発が進み，この定量技術が活かされる環境も整いつつあります。核医学は本質的に機能画像であることがその出発点であり，この点が核医学の診断学における重要な特徴ともなっています。</p>
+</div>
+<div>
+<h4>SPECT技術とデータ収集法</h4>
+<p>定量を語る際にカメラの性能としての</p>
+<ul>
+<li>分解能の改善</li>
+<li>感度の改善</li>
+</ul>
+<p>が定量の基本的な要素であることはいうまでもありません。</p>
+<p>さらに、SPECTのデータ収集法は画像収集の基本となるため、次にあげるようないくつかの要素が定量に関連して考慮されてきました。</p>
+<ul>
+<li>分解能の向上：部分容積効果の改善へ</li>
+<li>多核種同時収集：血流と各種機能の同時評価</li>
+<li>心電図同期収集：壁運動と定量改善</li>
+<li>動態収集：トレーサーのモデル化との併用</li>
+<li>360゜/180゜/90゜直交 収集：定量化の流れで見直し必要</li>
+<li>カメラ数と配置の多様化：最適な選択は？</li>
+</ul>
+</div>
+<div>
+<h4>散乱と吸収補正に関する基礎的技術</h4>
+<p>核医学画像では避けることのできなかった散乱と吸収の補正もようやく現実的な解決の方向が見えています。</p>
+<p>散乱の補正に関しては，In vitroのように単純に光電ピークのエネルギーウィンドウの定数倍を散乱成分として減算する方法では誤差が大きくなります。そこで，</p>
+<ol>
+<li>エネルギースペクトルの測定から散乱補正する方法</li>
+<li>複数のエネルギーウィンドウを利用する方法</li>
+<li>デコンボリューション法</li>
+</ol>
+<p>などが提案されています。筆者らのOgawaよる３エネルギーウィンドウ（TEW）法の経験では、実際的な補正が達成できることが確認されています。</p>
+<p>吸収補正については、吸収により体内深部のカウントの低下が生じたり，乳房，横隔膜などにより日常診療で経験されるアーチファクトの軽減と定量化の改善の観点からも，吸収の補正が望まれていました。そのためには，均一吸収体でない体内において，個別に吸収係数を計算し，スライス毎に補正を適応する方法が不可欠です。</p>
+<p>そのためには，トランスミッション・エミッションSPECTが必要となりますが，現在対象となっている核種の物理的特性を示します。</p>
+<table>
+<tbody>
+<tr>
+<th>核種</th>
+<th>γ線</th>
+<th>Ｘ線</th>
+<th>半減期</th>
+<th>壊変形式</th>
+</tr>
+<tr>
+<td>99mTc</td>
+<td>141keV(89%)</td>
+<td>-</td>
+<td>6時間</td>
+<td>核異性体転移</td>
+</tr>
+<tr>
+<td>201Tl</td>
+<td>167keV(10%)</td>
+<td>Hg-X 71keV</td>
+<td>73時間</td>
+<td>軌道電子捕獲</td>
+</tr>
+<tr>
+<td>153Gd</td>
+<td>97keV(28%)<br/>
+			103keV(20%)</td>
+<td>Eu-X41.5keV</td>
+<td>242日</td>
+<td>軌道電子捕獲</td>
+</tr>
+<tr>
+<td>57Co</td>
+<td>122keV (86%)<br/>
+			136keV(10%)</td>
+<td>-</td>
+<td>272日</td>
+<td>軌道電子捕獲</td>
+</tr>
+<tr>
+<td>241Am</td>
+<td>60keV(36%)</td>
+<td>-</td>
+<td>432年</td>
+<td>α壊変</td>
+</tr>
+</tbody>
+</table>
+<p>SPECTのガンマカメラ数とその配列も２検出器角度可変型など多彩になっており，線源も線線源をスキャニングさせる方法，面線源を用いる方法，線線源をシート上に配列する方法などがあります。また，多検出器では特に線線源に相対する位置に，コンバージング型や非対称型のコリメータを配置するなど工夫されています。</p>
+<p>吸収補正にあたり考慮される要素としては、以下のようなものがあります。</p>
+<ul>
+<li>線源：
+	<ul>
+<li>面線源，シート型線線源，線線源</li>
+<li>線源の固定型とスキャニング型</li>
+</ul>
+</li>
+<li>カメラ数：
+	<ul>
+<li>1検出器</li>
+<li>2検出器(対向,直交,可変)</li>
+<li>3検出器</li>
+</ul>
+</li>
+<li>コリメータ:
+	<ul>
+<li>平行コリメータ</li>
+<li>スラントホールコリメータ</li>
+<li>コンバージングコリメータ</li>
+<li>非対称ファンビームコリメータ</li>
+</ul>
+</li>
+</ul>
+<p>しかしながら，投影の視野から身体の端がはずれることによるトランケーションの効果，補正データとの位置ずれの影響，最善のトランスミッション線源の選択，体動の影響など，まだ基本的な押さえなければならない因子も多く検討がすすめられています。</p>
+</div>
+<div>
+<h4>臨床への応用</h4>
+<p>中枢神経のように比較的均一で静止した臓器と，心臓のように周辺の組織が複雑で動きのある臓器では定量の精度も変わってきます。実際に実用的でなければ，そして最終的には診断にインパクトを与えるものでなければこの方法も利用する価値がありません。現状での応用研究のいくつかを見ると，イヌ心筋の放射能についてSPECTによる定量を行い、摘出心筋組織標本とよく相関するとの報告があり，また臨床でも心筋SPECTで，感度，特異度ともに 改善したと報告されています。</p>
+<p>左より心筋短軸像の　現画像｜散乱補正｜吸収補正｜散乱＋吸収補正（慶応大学放射線科データ）。下壁と中隔のカウント差、内腔と心筋のコントラストの差に注目して下さい。<br/>
+検査のthroughputの観点から短時間での収集が強調される中で，研究的な有用性はあるにしても，この方法が確かな地位をルーチン検査の中に得られるのかどうか，今後の展開が期待される領域となっています。</p>
+</div>
+<div>
+<h4>References</h4>
+<ul>
+<li>Nakajima K, Taki J, et al: Effect of 360。　and 180。　rotation SPET on myocardial polar map: comparison of Tl-201, Tc-99m and I-123 labeled radiopharmaceuticals. Nucl Med Commun 1998; 19: 315-325</li>
+<li>Ljungberg M, King MA, et al. Comparison of four scatter correction methods using Monte-Carlo simulated source distributions. J Nucl Med 35:143-151 (1994)</li>
+<li>Ogawa K, Harata Y, et al: A practical method for position-dependent Compton scatter correction in single-photon emission CT. IEEE Trans Med Imag 10: 408-412 (1991)</li>
+<li>King MA, Benjamin MW, et al: Attenuation compensation for cardiac single-photon emission computed tomographic imaging: Part 1. Impact of attenuation and methods of estimating attenuation maps. J Nucl Cardiol 2: 513-524 (1995)</li>
+<li>Li J, Jaszczak RJ, Greer KL, Gilland DR, DeLong DM, Coleman RE. Evaluation of SPECT quantification of radiopharmacuetical distribution in canine myocardium. J Nucl Med 36; 278-286 (1995)</li>
+<li>Ficaro EP, Fessler JA, et al. Simultaneous transmission/emission myocardial perfusion tomography. Diagnositic accuracy of attenuation-corrected 99mTc-sestamibi single-photon emission computed tomography. Circulation 93:463-473 (1996)</li>
+</ul>
+</div>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMILeCalc01sについて</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #f7f9fc;
+      color: #222;
+    }
+    .container {
+      max-width: 760px;
+      margin: 24px auto;
+      background: #ffffff;
+      padding: 28px 24px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+    h1 {
+      color: #1f4e79;
+      margin-top: 0;
+      margin-bottom: 6px;
+      font-size: 1.8rem;
+    }
+    .author {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 12px;
+    }
+    h2 {
+      color: #1f4e79;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+    p {
+      margin: 8px 0;
+    }
+    .note {
+      font-size: 0.95rem;
+      color: #444;
+      background: #f2f6fb;
+      padding: 12px 14px;
+      border-left: 4px solid #1f4e79;
+      border-radius: 6px;
+    }
+    .links {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid #ddd;
+    }
+    .footer {
+      margin-top: 18px;
+      font-size: 0.85rem;
+      color: #666;
+      text-align: right;
+    }
+    a {
+      color: #0b63b6;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    ul {
+      margin-top: 6px;
+      padding-left: 22px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>SMILeCalc01s</h1>
+    <div class="author">
+      金沢大学　中嶋憲一 ほか
+    </div>
+
+    <p><strong>心筋<sup>123</sup>I-MIBGシンチグラフィに基づくレビー小体病確率モデル計算ツール</strong></p>
+
+    <h2>概要</h2>
+    <p>
+      本ツールは、心筋<sup>123</sup>I-MIBGシンチグラフィに基づくSMILe（Sympathetic MIBG Likelihood）指数を用いて、
+      レビー小体病（LBD）の存在確率を推定するものです。SMILe指数は、単純な二値分類ではなく、
+      0〜1の連続的な確率として疾患の可能性を示すロジスティック回帰モデルに基づいています。
+    </p>
+
+    <h2>多施設研究について</h2>
+    <p>
+      本モデルは、日本5施設および欧州3施設からなる多施設データと標準正常データベースを用いて
+      開発・検証されました。施設間差を補正するためH/M比は標準化され、
+      早期および後期H/M比と臨床情報を組み合わせたモデルが構築されています。
+    </p>
+
+    <h2>使用方法</h2>
+    <ul>
+      <li>早期および後期H/M比（必要に応じて臨床情報）を入力してください。</li>
+      <li>レビー小体病の推定確率が表示されます。</li>
+      <li>0に近い値は低確率、1に近い値は高確率を示します。</li>
+      <li>中間域（例：0.3〜0.7）は判定保留域（グレーゾーン）であり、後期像や追加の臨床情報が有用となる場合があります。</li>
+    </ul>
+
+    <h2>免責事項</h2>
+    <div class="note">
+      本ツールは公開された研究データに基づくものであり、教育・研究目的で提供されています。
+      医療機器ではなく、診断や治療方針の決定に単独で用いることはできません。
+      最終的な臨床判断は、症状、画像所見、および診療ガイドラインを踏まえ、
+      医療従事者が総合的に行ってください。
+    </div>
+
+    <div class="links">
+      <p><a href="https://link.springer.com/article/10.1007/s00259-025-07706-0" target="_blank" rel="noopener">原著論文はこちら</a></p>
+      <p><a href="https://www.wolframcloud.com/obj/nakajima/SMILeCalc01s" target="_blank" rel="noopener">SMILeCalc01sを開く</a></p>
+    </div>
+
+    <div class="footer">
+      文責：中嶋憲一
+    </div>
+  </div>
+</body>
+</html>

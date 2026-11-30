@@ -1,0 +1,633 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html lang="ja">
+
+	<head>
+		<meta http-equiv="content-type" content="text/html;charset=shift_jis">
+		<meta name="generator" content="Adobe GoLive">
+		<title>2005/11/13のWG会合での要旨</title>
+	</head>
+
+	<body bgcolor="#ffffff">
+		<p><font size="+3">心筋標準データベース作成WG</font></p>
+		<div align="right">
+			<p>update: 2005/11/13の会合での要旨</p>
+		</div>
+		<p><font size="+2" color="red">正常データの収集:　技術的観点から</font></p>
+		<ul>
+			<li><font color="#006600">心筋血流</font>
+				<ul>
+					<li>核種の条件
+						<ul>
+							<li>Tl-201
+							<li>Tc-99m MIBI/Tetrofosmin
+							<li><font color="black">運動負荷-安静，安静-運動負荷のいずれも可
+						</font></ul>
+					<li>投影データの条件
+						<ul>
+							<li>64x64, 128x128いずれも可
+							
+							
+							<li>6度/step以下
+							
+							
+							
+							<li><font color="black">360度収集と180度直交(鋭角）配列の２種類</font>
+							<li><font color="black">少なくとも安静はゲート収集</font>を行っていること（8-16分割可）
+							
+							<li><font color="black">collimator: LEHR, LEGPいずれも可 </font>
+							<li>体動がないこと，胆嚢の高集積がないなど，一般的なSPECT収集の適切な条件
+						
+						</ul>
+					<li>集める情報
+						<ul>
+							<li>加算された短軸断層像
+								<ul>
+									<li>再構成のfilter条件をできる限り統一 (Butterworth-rampであれば0.4-0.5 cycle/cmがおよその目安)
+								
+								</ul>
+							
+								
+							<li>QGS処理の最終結果のページのハードコピーまたは画面キャプチャー
+								<ul>
+									<li>容積，駆出分画，容積曲線の見えるもので，いずれも画像ファイルでも白黒の複写でも良い
+									<li>保存されていないケースはEDV, EFの情報をつける
+								</ul>
+							
+						</ul>
+					<li>DICOMデータへの変換
+					<li>患者情報のマスキング（適当なIDをつける。各施設を出る時点で匿名化）
+						<ul>
+							<li>核種と条件がみえるようにしておく-最終的に集めた後IDのつけなおしをする
+							<li>例　Kanazawa-TC-EX-360-0001など
+						</ul>
+					<li><font color="black">データを一旦,１施設に集め適否を確認</font>
+					<li>4DMESPECTまたはCedars Sinai - QPSで処理し，平均，SDなどの確認（いずれのソフトを使うかは要検討）
+					
+					<li>短軸データから症例の適否，ファイルの加算の適否を確認後，標準ファイルの作成-QPS, 4DMSPECT，その他に変換
+					<li>標準ファイルの各メーカーのワークステーションへの移行
+						<ul>
+							<li>短軸像からの各WSで処理のし直しが必要か，それとも最終の標準ファイルだけの移行で可能かは要検討
+						</ul>
+					
+				</ul>
+			
+			<li><font color="#006600"> BMIPP, MIBG</font>
+			<li>
+				<ul>
+					<li>核種の条件
+						<ul>
+							<li>I-123 BMIPP
+							
+							<li>I-123 MIBG
+						
+						</ul>
+					<li>投影データの条件
+						<ul>
+							<li>64x64, 128x128いずれも可
+							
+							<li>6度/step以下
+							
+							<li><font color="black">360度収集と180度直交(鋭角）配列の２種類</font>
+							<li>collimator: ME, LEGP, LEHR
+								<ul>
+									<li>LEHRとLEGPを別に集める
+									<li>MEで収集している施設はない
+								</ul>
+							
+						</ul>
+					<li>集める情報
+						<ul>
+							<li>短軸断層像
+							<li>I-123 MIBGは前面像のデータ（マトリクスは64～256）。ない場合は投影像の前面を代用
+						</ul>
+					<li>DICOMデータへの変換
+					
+					<li>4DMSPECT-Cedars Sinai / QPSで処理し，データの適否を確認
+					<li>短軸データより標準ファイルの作成
+					<li>標準ファイルの各メーカーのワークステーションへの移行
+				</ul>
+			
+		</ul>
+		<p><font color="red">
+				<ruby>
+					<rb>
+						収集 
+					</rb>
+				</ruby>
+				データの一覧</font></p>
+		<table border=1 cellpadding=0 cellspacing=0 width=797 style="border-collapse: collapse;table-layout:fixed">
+			<col class=xl25 width=55>
+			<col class=xl25 width=60>
+			<col class=xl25 width=73>
+			<col class=xl25 width=57>
+			<col class=xl25 width=88>
+			<col class=xl25 width=111>
+			<col class=xl25 width=76>
+			<col class=xl25 width=112>
+			<col class=xl24 width=101>
+			<tr height=37>
+				<td bgcolor="#0000ee" height=37 class=xl26 width=73>
+					<ruby>
+						<rb>
+							<font size="-1" color="white">種類</font> 
+						</rb>
+					</ruby>
+				</td>
+				<td class=xl27 bgcolor="#0000ee" width=60>
+					<ruby>
+						<rb>
+							<font size="-1" color="white">放射性医薬品</font> 
+						</rb>
+					</ruby>
+				</td>
+				<td class=xl27 bgcolor="#0000ee" width=73><font size="-1" color="white">コリメータ</font></td>
+				<td class=xl27 bgcolor="#0000ee" width=57>
+					<ruby>
+						<rb>
+							<font size="-1" color="white">回転範囲</font> 
+						</rb>
+					</ruby>
+				</td>
+				<td class=xl27 bgcolor="#0000ee" width=74><font size="-1" color="white">配列</font></td>
+				<td class=xl27 bgcolor="#0000ee" width=181><font size="-1" color="white">
+						<ruby>
+							<rb>
+								集 
+							</rb>
+						</ruby>
+						めるデータ</font></td>
+				<td class=xl27 bgcolor="#0000ee" width=133><font size="-1" color="white">ゲート 
+						<ruby>
+							<rb>
+								有無 
+							</rb>
+						</ruby>
+					</font></td>
+				<td class=xl28 bgcolor="#0000ee" width=126><font color="white">コメント</font></td>
+			</tr>
+			<tr height=18>
+				<td height=18 class=xl25 width=73><font size="-1">
+						<ruby>
+							<rb>
+								心筋 
+							</rb>
+						</ruby>
+						<ruby>
+							<rb>
+								血流 
+							</rb>
+						</ruby>
+					</font></td>
+				<td class=xl25 width=60><font size="-1">Tl-201</font></td>
+				<td class=xl25 width=73><font size="-1">LEGP/LEHR</font></td>
+				<td class=xl25 align=right width=57><font size="-1">360</font></td>
+				<td class=xl25 width=74></td>
+				<td class=xl25 width=181>
+					<ruby>
+						<rb>
+							<font size="-1">短軸像</font> 
+						</rb>
+					</ruby>
+				</td>
+				<td class=xl25 width=133><font size="-1">なし</font></td>
+				<td class=xl25 width=126></td>
+			</tr>
+			<tr height=18>
+				<td height=18 class=xl25 width=73></td>
+				<td class=xl25 width=60></td>
+				<td class=xl25 width=73></td>
+				<td class=xl25 align=right width=57><font size="-1">180</font></td>
+				<td class=xl25 width=74><font size="-1">直交/鋭角</font></td>
+				<td class=xl25 width=181>
+					<ruby>
+						<rb>
+							<font size="-1">短軸像</font> 
+						</rb>
+					</ruby>
+				</td>
+				<td class=xl25 width=133><font size="-1">なし</font></td>
+				<td class=xl25 width=126></td>
+			</tr>
+			<tr height=23>
+				<td height=23 class=xl25 width=73></td>
+				<td class=xl25 width=60 height="23"><font size="-1">MIBI,Tf</font></td>
+				<td class=xl25 width=73 height="23"><font size="-1">LEGP/LEHR</font></td>
+				<td class=xl25 align=right width=57 height="23"><font size="-1">360</font></td>
+				<td class=xl25 width=74 height="23"></td>
+				<td class=xl25 width=181 height="23"><font size="-1">
+						<ruby>
+							<rb>
+								短軸像 
+							</rb>
+						</ruby>
+						（ 
+						<ruby>
+							<rb>
+								加算 
+							</rb>
+						</ruby>
+						<ruby>
+							<rb>
+								と 
+							</rb>
+						</ruby>
+						<ruby>
+							<rb>
+								加算前 
+							</rb>
+						</ruby>
+						<ruby>
+							<rb>
+								# 
+							</rb>
+						</ruby>
+						）</font></td>
+				<td class=xl25 width=133 height="23"><font size="-1">
+						<ruby>
+							<rb>
+								安静 
+							</rb>
+						</ruby>
+						はゲート8-16F</font></td>
+				<td class=xl25 width=126 height="23"><font size="-1">QGS result page**</font></td>
+			</tr>
+			<tr height=23>
+				<td height=23 class=xl31 width=73><font size="-1">　</font></td>
+				<td class=xl31 width=60 height="23"><font size="-1">　</font></td>
+				<td class=xl31 width=73 height="23"><font size="-1">　</font></td>
+				<td class=xl31 align=right width=57 height="23"><font size="-1">180</font></td>
+				<td class=xl31 width=74 height="23"><font size="-1">直交/鋭角</font></td>
+				<td class=xl31 width=181 height="23"><font size="-1">
+						<ruby>
+							<rb>
+								短軸像 
+							</rb>
+						</ruby>
+						（ 
+						<ruby>
+							<rb>
+								加算 
+							</rb>
+						</ruby>
+						<ruby>
+							<rb>
+								と 
+							</rb>
+						</ruby>
+						<ruby>
+							<rb>
+								加算前# 
+							</rb>
+						</ruby>
+						）</font></td>
+				<td class=xl31 width=133 height="23"><font size="-1">
+						<ruby>
+							<rb>
+								安静 
+							</rb>
+						</ruby>
+						はゲート8-16F</font></td>
+				<td class=xl31 width=126 height="23"><font size="-1">QGS result page**</font></td>
+			</tr>
+			<tr height=18>
+				<td height=18 class=xl25 width=73>
+					<ruby>
+						<rb>
+							<font size="-1">脂肪酸</font> 
+						</rb>
+					</ruby>
+				</td>
+				<td class=xl25 width=60><font size="-1">BMIPP</font></td>
+				<td class=xl25 width=73><font size="-1">LEHR</font></td>
+				<td class=xl25 align=right width=57><font size="-1">360</font></td>
+				<td class=xl25 width=74></td>
+				<td class=xl25 width=181>
+					<ruby>
+						<rb>
+							<font size="-1">短軸像</font> 
+						</rb>
+					</ruby>
+				</td>
+				<td class=xl25 width=133><font size="-1">なし</font></td>
+				<td class=xl25 width=126></td>
+			</tr>
+			<tr height=18>
+				<td height=18 class=xl29 width=73><font size="-1">　</font></td>
+				<td class=xl29 width=60><font size="-1">　</font></td>
+				<td class=xl29 width=73><font size="-1">　</font></td>
+				<td class=xl29 align=right width=57><font size="-1">180</font></td>
+				<td class=xl29 width=74><font size="-1">直交/鋭角</font></td>
+				<td class=xl29 width=181>
+					<ruby>
+						<rb>
+							<font size="-1">短軸像</font> 
+						</rb>
+					</ruby>
+				</td>
+				<td class=xl29 width=133><font size="-1">なし</font></td>
+				<td class=xl29 width=126>　</td>
+			</tr>
+			<tr height=18>
+				<td height=18 class=xl25 width=73></td>
+				<td class=xl25 width=60></td>
+				<td class=xl25 width=73><font size="-1">LEGP*</font></td>
+				<td class=xl25 align=right width=57><font size="-1">360</font></td>
+				<td class=xl25 width=74></td>
+				<td class=xl25 width=181>
+					<ruby>
+						<rb>
+							<font size="-1">短軸像</font> 
+						</rb>
+					</ruby>
+				</td>
+				<td class=xl25 width=133><font size="-1">なし</font></td>
+				<td class=xl25 width=126></td>
+			</tr>
+			<tr height=19>
+				<td height=19 class=xl31 width=73><font size="-1">　</font></td>
+				<td class=xl31 width=60><font size="-1">　</font></td>
+				<td class=xl31 width=73><font size="-1">　</font></td>
+				<td class=xl31 align=right width=57><font size="-1">180</font></td>
+				<td class=xl31 width=74><font size="-1">直交/鋭角</font></td>
+				<td class=xl31 width=181>
+					<ruby>
+						<rb>
+							<font size="-1">短軸像</font> 
+						</rb>
+					</ruby>
+				</td>
+				<td class=xl31 width=133><font size="-1">なし</font></td>
+				<td class=xl31 width=126>　</td>
+			</tr>
+			<tr height=18>
+				<td height=18 class=xl25 width=73>
+					<ruby>
+						<rb>
+							<font size="-1">交感神経</font> 
+						</rb>
+					</ruby>
+				</td>
+				<td class=xl25 width=60><font size="-1">MIBG</font></td>
+				<td class=xl25 width=73><font size="-1">LEHR</font></td>
+				<td class=xl25 align=right width=57><font size="-1">360</font></td>
+				<td class=xl25 width=74></td>
+				<td class=xl25 width=181><font size="-1">
+						<ruby>
+							<rb>
+								短軸像 
+							</rb>
+						</ruby>
+						, 
+						<ruby>
+							<rb>
+								前面像 
+							</rb>
+						</ruby>
+					</font></td>
+				<td class=xl25 width=133><font size="-1">なし</font></td>
+				<td class=xl25 width=126></td>
+			</tr>
+			<tr height=18>
+				<td height=18 class=xl29 width=73><font size="-1">　</font></td>
+				<td class=xl29 width=60><font size="-1">　</font></td>
+				<td class=xl29 width=73><font size="-1">　</font></td>
+				<td class=xl29 align=right width=57><font size="-1">180</font></td>
+				<td class=xl29 width=74><font size="-1">
+						<ruby>
+							<rb>
+								直交 
+							</rb>
+						</ruby>
+						/ 
+						<ruby>
+							<rb>
+								鋭角 
+							</rb>
+						</ruby>
+					</font></td>
+				<td class=xl29 width=181><font size="-1">
+						<ruby>
+							<rb>
+								短軸像 
+							</rb>
+						</ruby>
+						, 
+						<ruby>
+							<rb>
+								前面像 
+							</rb>
+						</ruby>
+					</font></td>
+				<td class=xl29 width=133><font size="-1">なし</font></td>
+				<td class=xl29 width=126>　</td>
+			</tr>
+			<tr height=18>
+				<td height=18 class=xl25 width=73></td>
+				<td class=xl25 width=60></td>
+				<td class=xl25 width=73><font size="-1">LEGP*</font></td>
+				<td class=xl25 align=right width=57><font size="-1">360</font></td>
+				<td class=xl25 width=74></td>
+				<td class=xl25 width=181><font size="-1">
+						<ruby>
+							<rb>
+								短軸像 
+							</rb>
+						</ruby>
+						, 
+						<ruby>
+							<rb>
+								前面像 
+							</rb>
+						</ruby>
+					</font></td>
+				<td class=xl25 width=133><font size="-1">なし</font></td>
+				<td class=xl25 width=126></td>
+			</tr>
+			<tr height=19>
+				<td height=19 class=xl31 width=73><font size="-1">　</font></td>
+				<td class=xl31 width=60><font size="-1">　</font></td>
+				<td class=xl31 width=73><font size="-1">　</font></td>
+				<td class=xl31 align=right width=57><font size="-1">180</font></td>
+				<td class=xl31 width=74><font size="-1">
+						<ruby>
+							<rb>
+								直交 
+							</rb>
+						</ruby>
+						/ 
+						<ruby>
+							<rb>
+								鋭角 
+							</rb>
+						</ruby>
+					</font></td>
+				<td class=xl31 width=181><font size="-1">
+						<ruby>
+							<rb>
+								短軸像 
+							</rb>
+						</ruby>
+						, 
+						<ruby>
+							<rb>
+								前面像 
+							</rb>
+						</ruby>
+					</font></td>
+				<td class=xl31 width=133><font size="-1">なし</font></td>
+				<td class=xl31 width=126>　</td>
+			</tr>
+		</table>
+		<table border=0 cellpadding=0 cellspacing=0 width=883 style="border-collapse: collapse;table-layout:fixed">
+			<tr height=18>
+				<td width="263" height=18 class=xl24 colspan=4>
+					<ul>
+						<li><font size="-1">*　 I-123でMEを<ruby>
+									<rb>用</rb>
+								</ruby>いている<ruby>
+									<rb>
+										施設 
+									</rb>
+								</ruby>
+								なし</font>
+						<li><font size="-1">#　ゲートについては保存されていれば 
+								<ruby>
+									<rb>加算前</rb>
+								</ruby>の<ruby>
+									<rb>短軸</rb>
+								</ruby>
+								も</font>
+						<li><font size="-1">**　QGSのページが保存されていなければ少なくともEF,EDVの値</font>
+					</ul>
+				</td>
+			</tr>
+		</table>
+		<hr>
+		<p><font size="+2" color="red">各施設のデータ収集に関する協力依頼</font></p>
+		<ul>
+			<li>学会のWGとして正常データを匿名化の上集めることにつき各施設で承認を得る。年内に各施設に依頼状を送る<li>個人情報保護の課題はあるが，完全に正常例で，かつ学会主導の標準ファイルなので，協力は得られやすい。<li>患者個人の承諾は不要。過去のデータであり，本WGだけのためのデータ収集は発生しないことを記載する。<li>金沢大学での個人情報保護に関する見解<ul>
+					<li>臨床試験管理センター：正常データを集めることを何らかの形で公開しておいた方が良い<li>倫理委員会：個人情報に関する不利な点は生じないので問題が少なく，倫理委員会をとおす必要があるかどうかは考え方による。大学としては，本人の承諾がないデータを扱い，かつ複数施設から当大学に集めるので，念のために通しておいた方が無難とのことで，12月の倫理委員会にかける。</ul>
+			<li>各施設の収集条件を調査して必要数を確定。不足すれば，他の施設にお願いする
+		</ul>
+		<font color="#0000ee">
+			<hr>
+		</font>
+		<p><font size="+2" color="red">正常例の選択</font></p>
+		<ul>
+			<li><font color="#006600">心筋血流</font>
+				<ul>
+					<li>過去のデータでもよい
+					
+					
+					<li>正常例の選択基準：臨床上のチェック項目リストを作る
+						<ul>
+							<li>年齢，性別，身長，体重
+							
+							<li>>血流：負荷は運動とし，薬剤負荷は除く
+								<ul>
+									<li>安静と負荷時の心拍，血圧
+									<li>心電図の虚血性変化がない
+								</ul>
+							<li>基礎疾患に心疾患がない
+							
+							<li>合併症：薬剤治療を要する高血圧，糖尿病を除く
+							<li>PVC頻発，心房細動などゲート処理に不適切な不整脈の症例を除く
+							
+							<li>Gated SPECTで正常駆出分画，容積とmotion正常
+							
+							<li>Small heart(ESV&lt;20)は除く
+							
+							<li>冠動脈が正常の患者または冠動脈造影の適応のない患者
+						</ul>
+					
+				</ul>
+			
+			
+			
+			<li>目標症例数：各40例
+				<ul>
+					<li>各ファイル40例
+				</ul>
+			<li>進行状況の定期的確認
+		</ul>
+		<p><font color="#006600">BMIPP, MIBG</font></p>
+		<ul>
+			<ul>
+				<li>過去のデータでもよい
+				
+				<li>正常例の選択基準：臨床上のチェック項目リストを作る
+					
+					<ul>
+						<li>年齢，性別，身長，体重
+						
+						<li>基礎疾患に心疾患がない
+						<li>合併症：薬剤治療を要する高血圧と糖尿病を除く
+						<li>不整脈の症例を除く（PVCなどの軽度の不整脈は可）
+						
+						<li>冠動脈が正常の患者または冠動脈造影の適応のない患者
+						
+							
+						
+					
+						<li>MIBG
+							<ul>
+								<li>Parkinsonなど異常がでることが知られている病態を除く
+								<li>正常を入手できる施設が限られているので，他施設にも協力を依頼することができる
+							</ul>
+						
+					</ul>
+				
+				<li>以後, 血流SPECTと同様
+			</ul>
+			<li>目標症例数：各40例
+			<li>進行状況の定期的確認
+		
+		</ul>
+		<hr>
+		<p><font size="+2" color="red">正常ファイルのWSへの移行</font></p>
+		<ul>
+			<li>各WSへのデータの移行
+			<li>メーカーで事前に登録可能か，あるいはユーザーレベルで登録するか
+				<ul>
+					<li>この場合，医療機器の承認が必要？
+				</ul>
+			<li>短軸SPECTデータで渡して各病院で処理するのではなく，正常ファイル(mean,SD)として渡したいが，形式は要検討
+		</ul>
+		<p><font size="+2" color="red">正常ファイルの内容の公開</font></p>
+		<ul>
+			<li>版権は日本核医学会
+			<li>正常ファイルの内容を公開する（ANMなどに報告の形か）
+			<li>論文を引用して，利用できるようにする
+			<li>この後，この正常ファイルが使えるかどうかの調査が必要（このWG以後）
+		</ul>
+		<hr>
+		<p><font size="+2" color="red">関連する費用</font></p>
+		<ul>
+			<li>WGの予算
+			<li>科研費の一部（中嶋）
+		</ul>
+		<p>いずれも額は多くないが一部の消耗品は購入できますので，費用が発生するところをお知らせ下さい（保存用メディア-MO, CD，通信関連など）。</p>
+		<hr>
+		<p><img src="MyoWGflow1.gif" alt="" border="0" livesrc="MyoWGflow.bmp" width="612" height="792"></p>
+		<p><font color="red">年内にしておくこと</font></p>
+		<ul>
+			<li>各社のデータが１施設に集められるか確認：１例のみCDで送って頂く
+				
+				<ul>
+					<li>血流のサンプルなので短軸像であれば何でも良い
+					<li>DICOMデータ
+					<li>名前を匿名化して下さい
+					<li>金沢大学/東芝esoftで読み込みできるか確認します
+					<li>メディアはCD書き出し可能ですか？
+				
+				</ul>
+			
+			<li>各施設にWGからの依頼状を送り，データの持ち出しに問題がないことを確認しておく
+			
+			<li>各施設のデータ収集条件と，集めることのできそうな症例数を確認
+			<li>各施設で保存できるメディアの種類を確認(CDRなら単純ですが)
+		</ul>
+	</body>
+
+</html>
